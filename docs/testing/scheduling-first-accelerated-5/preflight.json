@@ -1,0 +1,13 @@
+{
+  "recorded_at": "2026-11-23T11:51:35.322382+08:00",
+  "available_RAM_GiB": 3.652,
+  "total_RAM_GiB": 15.711,
+  "RAM_gate": true,
+  "free_disk_GiB": 59.64,
+  "cache": "ESTABLISHED_ACCESS_DENIED_NOT_REPROBED",
+  "prospective_baseline": "NOT_APPROVED_NOT_ADOPTED",
+  "native": "BLOCKED_PRESERVATION",
+  "Edge": "BLOCKED_PRESERVATION",
+  "operator_command_executed": false,
+  "permission_or_cache_changes": false
+}

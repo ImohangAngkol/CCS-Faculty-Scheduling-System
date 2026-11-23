@@ -1,0 +1,11 @@
+{
+  "recorded_at": "2026-11-23T12:14:21.005411+08:00",
+  "available_RAM_GiB": 4.805,
+  "total_RAM_GiB": 15.711,
+  "free_disk_GiB": 59.15,
+  "RAM_gate": true,
+  "native_workers_launched": 0,
+  "Edge_launched": 0,
+  "preservation_gate": "UNRESOLVED",
+  "cache_reprobed": false
+}

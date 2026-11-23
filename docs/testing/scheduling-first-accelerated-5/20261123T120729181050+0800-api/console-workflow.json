@@ -1,0 +1,1324 @@
+{
+  "classification": "ASGI_HTTP_REAL_GA_IN_PROCESS_NOT_NATIVE_NOT_BROWSER",
+  "records": [
+    {
+      "contract": "prototype-frozen-native-adapter-v1",
+      "release": "b7ac150601c1214f159a4f829db2c1c5bd8b8bd95cb7ece4202fd4d25a3d80a8",
+      "run": {
+        "contract": "fictional-scheduling-continuation-v1",
+        "prototype_only": true,
+        "production_admission": "BLOCKED",
+        "institutional_promotion": false,
+        "continuous_optimization": "DISABLED",
+        "active_institutional_restore": false,
+        "seven_day": "NO_GO",
+        "run_id": "4e1eb3f0-9b49-43ae-bf36-4fc347329923",
+        "state": "BETWEEN_SEGMENTS",
+        "sequence": 1,
+        "tip": "25ff7c5360b282fdd3b51fe7c11bbe3b3ca495d1faba29458cba6a57c6e96ea3",
+        "preparation_id": "a758620f-8dad-42b7-b72d-4aabc0b724ab",
+        "provenance": {
+          "base_bundle": "c02e12d966cb9fd06a51cebefc502e7fd59815dcdbe001657e43ae6c9b56121e",
+          "contract": "fictional-input-preparation-v1",
+          "minimum_policy": {
+            "actor": "00000000-0000-4000-8000-000000007501",
+            "at": "2026-11-23T04:07:37.162573+00:00",
+            "digest": "4a2a4b7f0778756a9acafe51ea79a277a46d2de5b9351facb2acb9e64b5e0d29",
+            "minimums": [
+              {
+                "faculty_code": 2,
+                "minimum_teaching_units": 3
+              }
+            ],
+            "revision": 1
+          },
+          "original_source_dataset": "475552520369a5853fc56e15c43446f81d958d3f2eea554b32f725b24d948a05",
+          "preference_revisions": {
+            "1": {
+              "digest": "fa1290d0933917d0bd97295ed48d4fc4af0da423639b090ef119c180bad8dbf2",
+              "revision": 0
+            },
+            "2": {
+              "digest": "20815eab37b0c364db32815d717a1ea009b611cb8d538265c2405a7c0c0ab7d3",
+              "revision": 1
+            }
+          },
+          "preferences_digest": "8c3123d278191e947b96440eeb647ee85abfbbb6572441ef57765229c781b9ee",
+          "scope": {
+            "academic_year": "FICTIONAL-YEAR",
+            "catalog_revision": "FICTIONAL-CATALOG-1",
+            "department_id": "00000000-0000-4000-8000-000000007510",
+            "term": "FICTIONAL-TERM"
+          },
+          "weights_policy": {
+            "actor": "00000000-0000-4000-8000-000000007561",
+            "approval": "FICTIONAL_DEPARTMENT_CHAIR_APPROVED_COEFFICIENTS_NOT_INSTITUTIONAL",
+            "at": "2026-11-23T04:07:36.905067+00:00",
+            "body": {
+              "absolute_max_teaching_load": 40,
+              "daily_load_penalty": 10,
+              "daily_load_step_minutes": 60,
+              "day_penalty": 17,
+              "gap_penalty": 10,
+              "heavy_overload_penalty": 25,
+              "lecture_lab_penalty": 5,
+              "load_balance_penalty": 10,
+              "load_tolerance": 3,
+              "max_daily_teaching_minutes": 360,
+              "max_preparations": 3,
+              "overload_penalty": 10,
+              "overload_warning_threshold": 30,
+              "preparation_penalty": 10,
+              "regular_teaching_load": 24,
+              "subject_penalty": 70,
+              "target_teaching_load": 12,
+              "time_penalty": 10,
+              "total_workload_target": 24,
+              "underload_penalty": 25,
+              "workload_step_units": 3
+            },
+            "digest": "568ed002b635fe4c5835deb46c4b76e815857ef26567e53496ea13b8ed52888a",
+            "revision": 1
+          }
+        },
+        "evaluation_fingerprint": "c290b18bae4f8d7ffad340cab7f469d48610891c0968e3c86f37e316211b1bea",
+        "result": {
+          "adapter_release": "b7ac150601c1214f159a4f829db2c1c5bd8b8bd95cb7ece4202fd4d25a3d80a8",
+          "bundle_fingerprint": "f000e6319c9d03decb90786d801dff7fe216ea0d40b3a2e4d1de53978f965ffb",
+          "execution_mode": "OFFLINE_IN_PROCESS_TRANSPORT_NOT_NATIVE",
+          "generated": true,
+          "native_supervision_verified": false,
+          "original_result": {
+            "baseline_source": "fresh",
+            "best_fitness": 450.0,
+            "faculty_analysis": {
+              "daily_load": [
+                {
+                  "Faculty_Code": 1.0,
+                  "Fri": 0.0,
+                  "Mon": 0.0,
+                  "Sat": 1.5,
+                  "Thu": 0.0,
+                  "Tue": 0.0,
+                  "Wed": 1.5
+                },
+                {
+                  "Faculty_Code": 2.0,
+                  "Fri": 0.0,
+                  "Mon": 0.0,
+                  "Sat": 0.0,
+                  "Thu": 0.0,
+                  "Tue": 3.0,
+                  "Wed": 0.0
+                }
+              ],
+              "faculty": [
+                {
+                  "Absolute_Load_Deviation": 0.0,
+                  "Daily_Teaching_Load_Penalty": 0,
+                  "Day_Importance": 0,
+                  "Day_Penalty": 0,
+                  "Day_Satisfaction": null,
+                  "Exact_Schedule_Satisfaction": null,
+                  "Faculty_Code": 1.0,
+                  "Faculty_Priority": 1,
+                  "Gap_Importance": 0,
+                  "Lecture_Lab_Importance": 0,
+                  "Lecture_Lab_Penalty": 0,
+                  "Load_Balance_Penalty": 225,
+                  "Load_Deviation": 0.0,
+                  "Matched_Schedule_Blocks": 0,
+                  "Preferred_Schedule_Blocks": 0,
+                  "Preparation_Penalty": 0,
+                  "Preparations": 1.0,
+                  "Priority_Weight": 1,
+                  "Schedule_Style_Penalty": 0,
+                  "Subject_Importance": 0,
+                  "Subject_Penalty": 0.0,
+                  "Subject_Satisfaction": null,
+                  "Teaching_Load": 3.0,
+                  "Time_Importance": 0,
+                  "Time_Penalty": 0,
+                  "Time_Satisfaction": null,
+                  "Total_Penalty": 225.0
+                },
+                {
+                  "Absolute_Load_Deviation": 0.0,
+                  "Daily_Teaching_Load_Penalty": 0,
+                  "Day_Importance": 5,
+                  "Day_Penalty": 0,
+                  "Day_Satisfaction": null,
+                  "Exact_Schedule_Satisfaction": null,
+                  "Faculty_Code": 2.0,
+                  "Faculty_Priority": 1,
+                  "Gap_Importance": 0,
+                  "Lecture_Lab_Importance": 0,
+                  "Lecture_Lab_Penalty": 0,
+                  "Load_Balance_Penalty": 225,
+                  "Load_Deviation": 0.0,
+                  "Matched_Schedule_Blocks": 0,
+                  "Preferred_Schedule_Blocks": 0,
+                  "Preparation_Penalty": 0,
+                  "Preparations": 1.0,
+                  "Priority_Weight": 1,
+                  "Schedule_Style_Penalty": 0,
+                  "Subject_Importance": 3,
+                  "Subject_Penalty": 0.0,
+                  "Subject_Satisfaction": 100.0,
+                  "Teaching_Load": 3.0,
+                  "Time_Importance": 3,
+                  "Time_Penalty": 0,
+                  "Time_Satisfaction": null,
+                  "Total_Penalty": 225.0
+                }
+              ],
+              "summary": {
+                "average_teaching_load": 3.0,
+                "fitness_breakdown": {
+                  "daily_teaching_load": 0,
+                  "day_preference": 0,
+                  "lecture_lab_preference": 0,
+                  "number_of_preparations": 0,
+                  "schedule_style": 0,
+                  "subject_preference": 0.0,
+                  "teaching_load_balance": 450,
+                  "time_preference": 0
+                },
+                "parameters": {
+                  "daily_load_penalty": 10,
+                  "daily_load_step_minutes": 60,
+                  "day_penalty": 17,
+                  "gap_penalty": 10,
+                  "lecture_lab_penalty": 5,
+                  "load_balance_penalty": 10,
+                  "load_tolerance": 3,
+                  "max_daily_teaching_minutes": 360,
+                  "max_preparations": 3,
+                  "preparation_penalty": 10,
+                  "subject_penalty": 70,
+                  "target_teaching_load": 12,
+                  "time_penalty": 10
+                },
+                "professor_analysis": {
+                  "Average_Teaching_Load": 3.0,
+                  "Day_Penalty": 0,
+                  "Preparation_Penalty": 0,
+                  "Subject_Penalty": 0.0,
+                  "Time_Penalty": 0,
+                  "Total_Fitness": 450.0
+                },
+                "total_fitness": 450.0
+              }
+            },
+            "fitness_breakdown": {
+              "daily_teaching_load": 0,
+              "day_preference": 0,
+              "lecture_lab_preference": 0,
+              "number_of_preparations": 0,
+              "schedule_style": 0,
+              "subject_preference": 0.0,
+              "teaching_load_balance": 450,
+              "time_preference": 0
+            },
+            "generations_completed": 0,
+            "history": [
+              {
+                "best_fitness": 450.0,
+                "generation": 0
+              }
+            ],
+            "population_size": 2,
+            "saved_best_fitness": null,
+            "saved_best_updated": false,
+            "schedule": [
+              {
+                "day": "W",
+                "end": "18:00",
+                "faculty": "1",
+                "room": "Fictional prototype room",
+                "section": "SYN-P-0",
+                "start": "16:30",
+                "subject": "SYN-WA",
+                "title": "Fictional prototype",
+                "type": "Lecture"
+              },
+              {
+                "day": "S",
+                "end": "18:00",
+                "faculty": "1",
+                "room": "Fictional prototype room",
+                "section": "SYN-P-0",
+                "start": "16:30",
+                "subject": "SYN-WA",
+                "title": "Fictional prototype",
+                "type": "Lecture"
+              },
+              {
+                "day": "T",
+                "end": "10:30",
+                "faculty": "2",
+                "room": "Fictional prototype room",
+                "section": "SYN-P-1",
+                "start": "07:30",
+                "subject": "SYN-WB",
+                "title": "Fictional prototype",
+                "type": "Lecture"
+              }
+            ],
+            "starting_baseline_fitness": null
+          },
+          "process_observation_fingerprint": "80f04d39c24c65b8788cf13aa0b14162e7087119c6556103ed550a5c170523ea",
+          "provenance": {
+            "base_bundle": "c02e12d966cb9fd06a51cebefc502e7fd59815dcdbe001657e43ae6c9b56121e",
+            "contract": "fictional-input-preparation-v1",
+            "minimum_policy": {
+              "actor": "00000000-0000-4000-8000-000000007501",
+              "at": "2026-11-23T04:07:37.162573+00:00",
+              "digest": "4a2a4b7f0778756a9acafe51ea79a277a46d2de5b9351facb2acb9e64b5e0d29",
+              "minimums": [
+                {
+                  "faculty_code": 2,
+                  "minimum_teaching_units": 3
+                }
+              ],
+              "revision": 1
+            },
+            "original_source_dataset": "475552520369a5853fc56e15c43446f81d958d3f2eea554b32f725b24d948a05",
+            "preference_revisions": {
+              "1": {
+                "digest": "fa1290d0933917d0bd97295ed48d4fc4af0da423639b090ef119c180bad8dbf2",
+                "revision": 0
+              },
+              "2": {
+                "digest": "20815eab37b0c364db32815d717a1ea009b611cb8d538265c2405a7c0c0ab7d3",
+                "revision": 1
+              }
+            },
+            "preferences_digest": "8c3123d278191e947b96440eeb647ee85abfbbb6572441ef57765229c781b9ee",
+            "scope": {
+              "academic_year": "FICTIONAL-YEAR",
+              "catalog_revision": "FICTIONAL-CATALOG-1",
+              "department_id": "00000000-0000-4000-8000-000000007510",
+              "term": "FICTIONAL-TERM"
+            },
+            "weights_policy": {
+              "actor": "00000000-0000-4000-8000-000000007561",
+              "approval": "FICTIONAL_DEPARTMENT_CHAIR_APPROVED_COEFFICIENTS_NOT_INSTITUTIONAL",
+              "at": "2026-11-23T04:07:36.905067+00:00",
+              "body": {
+                "absolute_max_teaching_load": 40,
+                "daily_load_penalty": 10,
+                "daily_load_step_minutes": 60,
+                "day_penalty": 17,
+                "gap_penalty": 10,
+                "heavy_overload_penalty": 25,
+                "lecture_lab_penalty": 5,
+                "load_balance_penalty": 10,
+                "load_tolerance": 3,
+                "max_daily_teaching_minutes": 360,
+                "max_preparations": 3,
+                "overload_penalty": 10,
+                "overload_warning_threshold": 30,
+                "preparation_penalty": 10,
+                "regular_teaching_load": 24,
+                "subject_penalty": 70,
+                "target_teaching_load": 12,
+                "time_penalty": 10,
+                "total_workload_target": 24,
+                "underload_penalty": 25,
+                "workload_step_units": 3
+              },
+              "digest": "568ed002b635fe4c5835deb46c4b76e815857ef26567e53496ea13b8ed52888a",
+              "revision": 1
+            }
+          },
+          "qualification": {
+            "faculty": [
+              {
+                "assigned_units": 3,
+                "faculty_code": 1,
+                "maximum_teaching_units": 40,
+                "minimum_deficit": null,
+                "minimum_teaching_units": null,
+                "soft_target_teaching_units": 24
+              },
+              {
+                "assigned_units": 3,
+                "faculty_code": 2,
+                "maximum_teaching_units": 40,
+                "minimum_deficit": 0,
+                "minimum_teaching_units": 3,
+                "soft_target_teaching_units": 24
+              }
+            ],
+            "fully_feasible_under_captured_policy": true,
+            "minimum_digest": "4a2a4b7f0778756a9acafe51ea79a277a46d2de5b9351facb2acb9e64b5e0d29",
+            "minimum_revision": 1,
+            "minimum_status": "EXPLICIT_MINIMA_SATISFIED",
+            "original_hard_constraints": "VALIDATED",
+            "subject_coverage": "COMPLETE"
+          },
+          "receipt": {
+            "academic_source_verification": "UNVERIFIED_U5G_CAPTURE_ONLY",
+            "bound_functions": 120,
+            "bundle_fingerprint": "f000e6319c9d03decb90786d801dff7fe216ea0d40b3a2e4d1de53978f965ffb",
+            "checkpoint_fingerprint": "4a5eb281fae3233fc24036836250890fb1d2c5c8c5d57f5206f8442d2a1326a5",
+            "checkpoint_sequence": 1,
+            "configuration_fingerprint": "a5c59432350ab4fdb921568ce99d673e433503f86d6ac70ad4b42e15607090d9",
+            "consumed_entry_fingerprint": "08a29266ce712e50f32e701c807f8b2d7c4b86179a612e500880d1076b2d911b",
+            "contract": "ga-bundle-consumption-receipt-v1",
+            "eligible_for_current": false,
+            "function_calls": 34446,
+            "institutional_authorization": "NOT_ESTABLISHED",
+            "loaded_model_fingerprint": "9eb18128010b1ba3d99dff6c7535fbb1f3cb90d0dd1f90b6faac13ca75f7b030",
+            "loader_contract": "ga-captured-input-bundle-v1",
+            "optimizer_fingerprint": "1630c61463969e76e682bf657ac1fa8e68aa03189b125fe435c3c23eb7a1714d",
+            "optimizer_version": "ga-bundle-consumer-v1",
+            "parent_checkpoint_fingerprint": null,
+            "publication": false,
+            "reasons": [],
+            "rng_entry_fingerprint": "342bc661df4acd3c27e0c30c011859c2bc11c595ef50d81bdc34fd5cffd49489",
+            "run_id": "5923ddf5-5ab6-453f-af70-d455f9a55d15",
+            "saved_best_promotion": false,
+            "scoring_context_fingerprint": "e82ee6a1f123dfac071d5eda719a06e1ccb53aa02d299fe7269023c5b10a0a16",
+            "state": "PAUSED",
+            "verification_scope": "TECHNICAL_CONSUMPTION_OF_CAPTURED_BUNDLE_ONLY",
+            "verification_status": "VERIFIED"
+          },
+          "schedule_promoted": false
+        },
+        "shortages": [],
+        "latest_candidate_fingerprint": "73d728b71c8fd79827cc6e5137895d4dba763ec26e537aa4ade52bf333277e12",
+        "reviews": [],
+        "commands": [
+          {
+            "action": "NATIVE_ADAPTER_OWNERSHIP",
+            "actor": "00000000-0000-4000-8000-000000007501",
+            "adapter_release": "b7ac150601c1214f159a4f829db2c1c5bd8b8bd95cb7ece4202fd4d25a3d80a8",
+            "at": "2026-11-23T04:07:38.098309+00:00",
+            "ownership": "25192a82bbe8ba2d99ac45ae0369c41d0c2fe54f9cfe034190f3c7025f071c8e",
+            "parent": null,
+            "run_id": "4e1eb3f0-9b49-43ae-bf36-4fc347329923",
+            "sequence": 1,
+            "fingerprint": "4d091602f4d4ad1fa86c7edb0487cf811359f7ecd4da83c125fd698e97fc88d5"
+          }
+        ],
+        "native_verified": false,
+        "browser_verified": false,
+        "generated": true,
+        "execution_classification": "OFFLINE_IN_PROCESS_TRANSPORT_NOT_NATIVE",
+        "segment_history": [
+          {
+            "adapter_release": "b7ac150601c1214f159a4f829db2c1c5bd8b8bd95cb7ece4202fd4d25a3d80a8",
+            "elapsed_seconds": 2.286417299997993,
+            "fence": 1,
+            "generation": 0,
+            "inner_fingerprint": "4a5eb281fae3233fc24036836250890fb1d2c5c8c5d57f5206f8442d2a1326a5",
+            "inner_parent": null,
+            "inner_sequence": 1,
+            "original_rng_fingerprint": "0b08fbc1ebee82330489ac370488e7db50a85608a080d9786421679cbf793a8b",
+            "parent": null,
+            "result_fingerprint": "73d728b71c8fd79827cc6e5137895d4dba763ec26e537aa4ade52bf333277e12",
+            "run_id": "4e1eb3f0-9b49-43ae-bf36-4fc347329923",
+            "sequence": 1
+          }
+        ],
+        "physical_worker_termination": "NOT_VERIFIED",
+        "checkpoint_witness": "CALLER_SUPPLIED_PROVIDER_NOT_DEPLOYMENT_QUALIFIED",
+        "legacy_cycle_native_projection": false
+      },
+      "supervision": {
+        "contract": "fictional-finite-supervisor-v1",
+        "run_id": "4e1eb3f0-9b49-43ae-bf36-4fc347329923",
+        "cycle_state": "BETWEEN_SEGMENTS",
+        "controller_state": "ACKNOWLEDGED",
+        "pending_reconciliation": false,
+        "failure_audit_error": null,
+        "history": [
+          {
+            "actor": "00000000-0000-4000-8000-000000007501",
+            "adapter_release": "b7ac150601c1214f159a4f829db2c1c5bd8b8bd95cb7ece4202fd4d25a3d80a8",
+            "at": 1795406858.1046338,
+            "before_sequence": 0,
+            "before_tip": null,
+            "binding": "8887407ffdc96a070daeff254678379fcfb4f8415c7b6650d18bc869ca393046",
+            "event": "SEGMENT_INTENT",
+            "fence": 1,
+            "lease_until": 1795406918.1046178,
+            "nonce": "88bc92e2-868b-4872-936e-e06d0b2d7e8e",
+            "owner": "6150bbd7-2f34-444c-b638-a57ac7e69e64",
+            "parent": null,
+            "run_id": "4e1eb3f0-9b49-43ae-bf36-4fc347329923",
+            "sequence": 1
+          },
+          {
+            "at": 1795406858.2738779,
+            "binding": "8887407ffdc96a070daeff254678379fcfb4f8415c7b6650d18bc869ca393046",
+            "created_100ns": null,
+            "event": "TRANSPORT_STARTED",
+            "fence": 1,
+            "mode": "OFFLINE_IN_PROCESS_TRANSPORT_NOT_NATIVE",
+            "nonce": "88bc92e2-868b-4872-936e-e06d0b2d7e8e",
+            "owner": "6150bbd7-2f34-444c-b638-a57ac7e69e64",
+            "parent": "8408d46af932c7e103359256cd6eaea3b8a0d4e5bfcd66e9170135a9e9a778b0",
+            "pid": null,
+            "preservation": null,
+            "run_id": "4e1eb3f0-9b49-43ae-bf36-4fc347329923",
+            "sequence": 2
+          },
+          {
+            "at": 1795406859.478755,
+            "binding": "8887407ffdc96a070daeff254678379fcfb4f8415c7b6650d18bc869ca393046",
+            "event": "TRANSPORT_EXIT",
+            "native_verified": false,
+            "nonce": "88bc92e2-868b-4872-936e-e06d0b2d7e8e",
+            "observation_fingerprint": "80f04d39c24c65b8788cf13aa0b14162e7087119c6556103ed550a5c170523ea",
+            "parent": "ace60896151dd50812aa2c0eab7be01e558e1af593f8badef1d11112e21af104",
+            "run_id": "4e1eb3f0-9b49-43ae-bf36-4fc347329923",
+            "sequence": 3
+          },
+          {
+            "actor": "00000000-0000-4000-8000-000000007501",
+            "at": 1795406861.02779,
+            "binding": "8887407ffdc96a070daeff254678379fcfb4f8415c7b6650d18bc869ca393046",
+            "checkpoint": {
+              "RNG_fingerprint": "0b08fbc1ebee82330489ac370488e7db50a85608a080d9786421679cbf793a8b",
+              "best_ever_present": true,
+              "best_fitness": 450.0,
+              "bundle_fingerprint": "f000e6319c9d03decb90786d801dff7fe216ea0d40b3a2e4d1de53978f965ffb",
+              "captured_policies_fingerprint": "86b8b6dc9231bb6f2337ddd2a680785123cdbb581194f22b903948d3dd4e2930",
+              "checkpoint_fingerprint": "4a5eb281fae3233fc24036836250890fb1d2c5c8c5d57f5206f8442d2a1326a5",
+              "configuration_fingerprint": "a5c59432350ab4fdb921568ce99d673e433503f86d6ac70ad4b42e15607090d9",
+              "generation": 0,
+              "history_fingerprint": "9b752003a47181d209ce3e9a17b5ee9119367b1bef560527f918dd22b459f392",
+              "history_points": 1,
+              "native_verified": false,
+              "next_generation": 1,
+              "optimizer_fingerprint": "1630c61463969e76e682bf657ac1fa8e68aa03189b125fe435c3c23eb7a1714d",
+              "original_codec_verified": true,
+              "population": 2,
+              "present": true,
+              "scoring_fingerprint": "e82ee6a1f123dfac071d5eda719a06e1ccb53aa02d299fe7269023c5b10a0a16",
+              "sequence": 1
+            },
+            "event": "VERIFIED_SEGMENT",
+            "fence": 1,
+            "native_transport": false,
+            "nonce": "88bc92e2-868b-4872-936e-e06d0b2d7e8e",
+            "parent": "f993e61c2daed96642acdc3df25c7237ff0f22907759f4e90e82065356ef56af",
+            "recovery_kind": "COMMITTED_NEW_BOUNDARY",
+            "run_id": "4e1eb3f0-9b49-43ae-bf36-4fc347329923",
+            "sequence": 4,
+            "sequence_observed": 1,
+            "tip_observed": "25ff7c5360b282fdd3b51fe7c11bbe3b3ca495d1faba29458cba6a57c6e96ea3"
+          }
+        ],
+        "checkpoint": {
+          "present": true,
+          "sequence": 1,
+          "generation": 0,
+          "next_generation": 1,
+          "population": 2,
+          "best_ever_present": true,
+          "best_fitness": 450.0,
+          "history_points": 1,
+          "history_fingerprint": "9b752003a47181d209ce3e9a17b5ee9119367b1bef560527f918dd22b459f392",
+          "RNG_fingerprint": "0b08fbc1ebee82330489ac370488e7db50a85608a080d9786421679cbf793a8b",
+          "checkpoint_fingerprint": "4a5eb281fae3233fc24036836250890fb1d2c5c8c5d57f5206f8442d2a1326a5",
+          "bundle_fingerprint": "f000e6319c9d03decb90786d801dff7fe216ea0d40b3a2e4d1de53978f965ffb",
+          "configuration_fingerprint": "a5c59432350ab4fdb921568ce99d673e433503f86d6ac70ad4b42e15607090d9",
+          "optimizer_fingerprint": "1630c61463969e76e682bf657ac1fa8e68aa03189b125fe435c3c23eb7a1714d",
+          "scoring_fingerprint": "e82ee6a1f123dfac071d5eda719a06e1ccb53aa02d299fe7269023c5b10a0a16",
+          "captured_policies_fingerprint": "86b8b6dc9231bb6f2337ddd2a680785123cdbb581194f22b903948d3dd4e2930",
+          "original_codec_verified": true,
+          "native_verified": false
+        },
+        "native_execution": "NOT_IMPLEMENTED_NOT_QUALIFIED",
+        "physical_termination": "NOT_VERIFIED",
+        "seven_day": "NO_GO",
+        "institutional_continuous_optimization": "DISABLED"
+      },
+      "transport": "OFFLINE_IN_PROCESS_TRANSPORT_NOT_NATIVE",
+      "physical_exit_verified": false,
+      "native_result_verified": false,
+      "attempt_count": 1,
+      "observations": [
+        {
+          "active_processes": null,
+          "created_100ns": null,
+          "exit_code": null,
+          "exit_verified": false,
+          "kind": "OFFLINE_IN_PROCESS_TRANSPORT_NOT_NATIVE",
+          "no_process_created": true,
+          "pid": null
+        }
+      ],
+      "failure_audit_error": null,
+      "recovery_death_observations": [],
+      "production_admission": "BLOCKED",
+      "institutional_promotion": false,
+      "seven_day": "NO_GO"
+    },
+    {
+      "contract": "prototype-frozen-native-adapter-v1",
+      "release": "b7ac150601c1214f159a4f829db2c1c5bd8b8bd95cb7ece4202fd4d25a3d80a8",
+      "run": {
+        "contract": "fictional-scheduling-continuation-v1",
+        "prototype_only": true,
+        "production_admission": "BLOCKED",
+        "institutional_promotion": false,
+        "continuous_optimization": "DISABLED",
+        "active_institutional_restore": false,
+        "seven_day": "NO_GO",
+        "run_id": "4e1eb3f0-9b49-43ae-bf36-4fc347329923",
+        "state": "COMPLETED",
+        "sequence": 2,
+        "tip": "3c43541c99aa97eb57c4b091dacec7009ed89c66f87d0d06064d5f76fb9bfa01",
+        "preparation_id": "a758620f-8dad-42b7-b72d-4aabc0b724ab",
+        "provenance": {
+          "base_bundle": "c02e12d966cb9fd06a51cebefc502e7fd59815dcdbe001657e43ae6c9b56121e",
+          "contract": "fictional-input-preparation-v1",
+          "minimum_policy": {
+            "actor": "00000000-0000-4000-8000-000000007501",
+            "at": "2026-11-23T04:07:37.162573+00:00",
+            "digest": "4a2a4b7f0778756a9acafe51ea79a277a46d2de5b9351facb2acb9e64b5e0d29",
+            "minimums": [
+              {
+                "faculty_code": 2,
+                "minimum_teaching_units": 3
+              }
+            ],
+            "revision": 1
+          },
+          "original_source_dataset": "475552520369a5853fc56e15c43446f81d958d3f2eea554b32f725b24d948a05",
+          "preference_revisions": {
+            "1": {
+              "digest": "fa1290d0933917d0bd97295ed48d4fc4af0da423639b090ef119c180bad8dbf2",
+              "revision": 0
+            },
+            "2": {
+              "digest": "20815eab37b0c364db32815d717a1ea009b611cb8d538265c2405a7c0c0ab7d3",
+              "revision": 1
+            }
+          },
+          "preferences_digest": "8c3123d278191e947b96440eeb647ee85abfbbb6572441ef57765229c781b9ee",
+          "scope": {
+            "academic_year": "FICTIONAL-YEAR",
+            "catalog_revision": "FICTIONAL-CATALOG-1",
+            "department_id": "00000000-0000-4000-8000-000000007510",
+            "term": "FICTIONAL-TERM"
+          },
+          "weights_policy": {
+            "actor": "00000000-0000-4000-8000-000000007561",
+            "approval": "FICTIONAL_DEPARTMENT_CHAIR_APPROVED_COEFFICIENTS_NOT_INSTITUTIONAL",
+            "at": "2026-11-23T04:07:36.905067+00:00",
+            "body": {
+              "absolute_max_teaching_load": 40,
+              "daily_load_penalty": 10,
+              "daily_load_step_minutes": 60,
+              "day_penalty": 17,
+              "gap_penalty": 10,
+              "heavy_overload_penalty": 25,
+              "lecture_lab_penalty": 5,
+              "load_balance_penalty": 10,
+              "load_tolerance": 3,
+              "max_daily_teaching_minutes": 360,
+              "max_preparations": 3,
+              "overload_penalty": 10,
+              "overload_warning_threshold": 30,
+              "preparation_penalty": 10,
+              "regular_teaching_load": 24,
+              "subject_penalty": 70,
+              "target_teaching_load": 12,
+              "time_penalty": 10,
+              "total_workload_target": 24,
+              "underload_penalty": 25,
+              "workload_step_units": 3
+            },
+            "digest": "568ed002b635fe4c5835deb46c4b76e815857ef26567e53496ea13b8ed52888a",
+            "revision": 1
+          }
+        },
+        "evaluation_fingerprint": "c290b18bae4f8d7ffad340cab7f469d48610891c0968e3c86f37e316211b1bea",
+        "result": {
+          "adapter_release": "b7ac150601c1214f159a4f829db2c1c5bd8b8bd95cb7ece4202fd4d25a3d80a8",
+          "bundle_fingerprint": "f000e6319c9d03decb90786d801dff7fe216ea0d40b3a2e4d1de53978f965ffb",
+          "execution_mode": "OFFLINE_IN_PROCESS_TRANSPORT_NOT_NATIVE",
+          "generated": true,
+          "native_supervision_verified": false,
+          "original_result": {
+            "baseline_source": "fresh",
+            "best_fitness": 450.0,
+            "faculty_analysis": {
+              "daily_load": [
+                {
+                  "Faculty_Code": 1.0,
+                  "Fri": 0.0,
+                  "Mon": 0.0,
+                  "Sat": 1.5,
+                  "Thu": 0.0,
+                  "Tue": 0.0,
+                  "Wed": 1.5
+                },
+                {
+                  "Faculty_Code": 2.0,
+                  "Fri": 0.0,
+                  "Mon": 0.0,
+                  "Sat": 0.0,
+                  "Thu": 0.0,
+                  "Tue": 3.0,
+                  "Wed": 0.0
+                }
+              ],
+              "faculty": [
+                {
+                  "Absolute_Load_Deviation": 0.0,
+                  "Daily_Teaching_Load_Penalty": 0,
+                  "Day_Importance": 0,
+                  "Day_Penalty": 0,
+                  "Day_Satisfaction": null,
+                  "Exact_Schedule_Satisfaction": null,
+                  "Faculty_Code": 1.0,
+                  "Faculty_Priority": 1,
+                  "Gap_Importance": 0,
+                  "Lecture_Lab_Importance": 0,
+                  "Lecture_Lab_Penalty": 0,
+                  "Load_Balance_Penalty": 225,
+                  "Load_Deviation": 0.0,
+                  "Matched_Schedule_Blocks": 0,
+                  "Preferred_Schedule_Blocks": 0,
+                  "Preparation_Penalty": 0,
+                  "Preparations": 1.0,
+                  "Priority_Weight": 1,
+                  "Schedule_Style_Penalty": 0,
+                  "Subject_Importance": 0,
+                  "Subject_Penalty": 0.0,
+                  "Subject_Satisfaction": null,
+                  "Teaching_Load": 3.0,
+                  "Time_Importance": 0,
+                  "Time_Penalty": 0,
+                  "Time_Satisfaction": null,
+                  "Total_Penalty": 225.0
+                },
+                {
+                  "Absolute_Load_Deviation": 0.0,
+                  "Daily_Teaching_Load_Penalty": 0,
+                  "Day_Importance": 5,
+                  "Day_Penalty": 0,
+                  "Day_Satisfaction": null,
+                  "Exact_Schedule_Satisfaction": null,
+                  "Faculty_Code": 2.0,
+                  "Faculty_Priority": 1,
+                  "Gap_Importance": 0,
+                  "Lecture_Lab_Importance": 0,
+                  "Lecture_Lab_Penalty": 0,
+                  "Load_Balance_Penalty": 225,
+                  "Load_Deviation": 0.0,
+                  "Matched_Schedule_Blocks": 0,
+                  "Preferred_Schedule_Blocks": 0,
+                  "Preparation_Penalty": 0,
+                  "Preparations": 1.0,
+                  "Priority_Weight": 1,
+                  "Schedule_Style_Penalty": 0,
+                  "Subject_Importance": 3,
+                  "Subject_Penalty": 0.0,
+                  "Subject_Satisfaction": 100.0,
+                  "Teaching_Load": 3.0,
+                  "Time_Importance": 3,
+                  "Time_Penalty": 0,
+                  "Time_Satisfaction": null,
+                  "Total_Penalty": 225.0
+                }
+              ],
+              "summary": {
+                "average_teaching_load": 3.0,
+                "fitness_breakdown": {
+                  "daily_teaching_load": 0,
+                  "day_preference": 0,
+                  "lecture_lab_preference": 0,
+                  "number_of_preparations": 0,
+                  "schedule_style": 0,
+                  "subject_preference": 0.0,
+                  "teaching_load_balance": 450,
+                  "time_preference": 0
+                },
+                "parameters": {
+                  "daily_load_penalty": 10,
+                  "daily_load_step_minutes": 60,
+                  "day_penalty": 17,
+                  "gap_penalty": 10,
+                  "lecture_lab_penalty": 5,
+                  "load_balance_penalty": 10,
+                  "load_tolerance": 3,
+                  "max_daily_teaching_minutes": 360,
+                  "max_preparations": 3,
+                  "preparation_penalty": 10,
+                  "subject_penalty": 70,
+                  "target_teaching_load": 12,
+                  "time_penalty": 10
+                },
+                "professor_analysis": {
+                  "Average_Teaching_Load": 3.0,
+                  "Day_Penalty": 0,
+                  "Preparation_Penalty": 0,
+                  "Subject_Penalty": 0.0,
+                  "Time_Penalty": 0,
+                  "Total_Fitness": 450.0
+                },
+                "total_fitness": 450.0
+              }
+            },
+            "fitness_breakdown": {
+              "daily_teaching_load": 0,
+              "day_preference": 0,
+              "lecture_lab_preference": 0,
+              "number_of_preparations": 0,
+              "schedule_style": 0,
+              "subject_preference": 0.0,
+              "teaching_load_balance": 450,
+              "time_preference": 0
+            },
+            "generations_completed": 1,
+            "history": [
+              {
+                "best_fitness": 450.0,
+                "generation": 0
+              },
+              {
+                "best_ever_fitness": 450.0,
+                "generation": 1,
+                "generation_best_fitness": 450.0
+              }
+            ],
+            "population_size": 2,
+            "saved_best_fitness": null,
+            "saved_best_updated": false,
+            "schedule": [
+              {
+                "day": "W",
+                "end": "18:00",
+                "faculty": "1",
+                "room": "Fictional prototype room",
+                "section": "SYN-P-0",
+                "start": "16:30",
+                "subject": "SYN-WA",
+                "title": "Fictional prototype",
+                "type": "Lecture"
+              },
+              {
+                "day": "S",
+                "end": "18:00",
+                "faculty": "1",
+                "room": "Fictional prototype room",
+                "section": "SYN-P-0",
+                "start": "16:30",
+                "subject": "SYN-WA",
+                "title": "Fictional prototype",
+                "type": "Lecture"
+              },
+              {
+                "day": "T",
+                "end": "10:30",
+                "faculty": "2",
+                "room": "Fictional prototype room",
+                "section": "SYN-P-1",
+                "start": "07:30",
+                "subject": "SYN-WB",
+                "title": "Fictional prototype",
+                "type": "Lecture"
+              }
+            ],
+            "starting_baseline_fitness": null
+          },
+          "process_observation_fingerprint": "80f04d39c24c65b8788cf13aa0b14162e7087119c6556103ed550a5c170523ea",
+          "provenance": {
+            "base_bundle": "c02e12d966cb9fd06a51cebefc502e7fd59815dcdbe001657e43ae6c9b56121e",
+            "contract": "fictional-input-preparation-v1",
+            "minimum_policy": {
+              "actor": "00000000-0000-4000-8000-000000007501",
+              "at": "2026-11-23T04:07:37.162573+00:00",
+              "digest": "4a2a4b7f0778756a9acafe51ea79a277a46d2de5b9351facb2acb9e64b5e0d29",
+              "minimums": [
+                {
+                  "faculty_code": 2,
+                  "minimum_teaching_units": 3
+                }
+              ],
+              "revision": 1
+            },
+            "original_source_dataset": "475552520369a5853fc56e15c43446f81d958d3f2eea554b32f725b24d948a05",
+            "preference_revisions": {
+              "1": {
+                "digest": "fa1290d0933917d0bd97295ed48d4fc4af0da423639b090ef119c180bad8dbf2",
+                "revision": 0
+              },
+              "2": {
+                "digest": "20815eab37b0c364db32815d717a1ea009b611cb8d538265c2405a7c0c0ab7d3",
+                "revision": 1
+              }
+            },
+            "preferences_digest": "8c3123d278191e947b96440eeb647ee85abfbbb6572441ef57765229c781b9ee",
+            "scope": {
+              "academic_year": "FICTIONAL-YEAR",
+              "catalog_revision": "FICTIONAL-CATALOG-1",
+              "department_id": "00000000-0000-4000-8000-000000007510",
+              "term": "FICTIONAL-TERM"
+            },
+            "weights_policy": {
+              "actor": "00000000-0000-4000-8000-000000007561",
+              "approval": "FICTIONAL_DEPARTMENT_CHAIR_APPROVED_COEFFICIENTS_NOT_INSTITUTIONAL",
+              "at": "2026-11-23T04:07:36.905067+00:00",
+              "body": {
+                "absolute_max_teaching_load": 40,
+                "daily_load_penalty": 10,
+                "daily_load_step_minutes": 60,
+                "day_penalty": 17,
+                "gap_penalty": 10,
+                "heavy_overload_penalty": 25,
+                "lecture_lab_penalty": 5,
+                "load_balance_penalty": 10,
+                "load_tolerance": 3,
+                "max_daily_teaching_minutes": 360,
+                "max_preparations": 3,
+                "overload_penalty": 10,
+                "overload_warning_threshold": 30,
+                "preparation_penalty": 10,
+                "regular_teaching_load": 24,
+                "subject_penalty": 70,
+                "target_teaching_load": 12,
+                "time_penalty": 10,
+                "total_workload_target": 24,
+                "underload_penalty": 25,
+                "workload_step_units": 3
+              },
+              "digest": "568ed002b635fe4c5835deb46c4b76e815857ef26567e53496ea13b8ed52888a",
+              "revision": 1
+            }
+          },
+          "qualification": {
+            "faculty": [
+              {
+                "assigned_units": 3,
+                "faculty_code": 1,
+                "maximum_teaching_units": 40,
+                "minimum_deficit": null,
+                "minimum_teaching_units": null,
+                "soft_target_teaching_units": 24
+              },
+              {
+                "assigned_units": 3,
+                "faculty_code": 2,
+                "maximum_teaching_units": 40,
+                "minimum_deficit": 0,
+                "minimum_teaching_units": 3,
+                "soft_target_teaching_units": 24
+              }
+            ],
+            "fully_feasible_under_captured_policy": true,
+            "minimum_digest": "4a2a4b7f0778756a9acafe51ea79a277a46d2de5b9351facb2acb9e64b5e0d29",
+            "minimum_revision": 1,
+            "minimum_status": "EXPLICIT_MINIMA_SATISFIED",
+            "original_hard_constraints": "VALIDATED",
+            "subject_coverage": "COMPLETE"
+          },
+          "receipt": {
+            "academic_source_verification": "UNVERIFIED_U5G_CAPTURE_ONLY",
+            "bound_functions": 120,
+            "bundle_fingerprint": "f000e6319c9d03decb90786d801dff7fe216ea0d40b3a2e4d1de53978f965ffb",
+            "checkpoint_fingerprint": "a644b57ac86a1524777b40ac229f7583c43374bb3d4668f21acea1d9cf89d9db",
+            "checkpoint_sequence": 2,
+            "configuration_fingerprint": "a5c59432350ab4fdb921568ce99d673e433503f86d6ac70ad4b42e15607090d9",
+            "consumed_entry_fingerprint": "c0ffff600c4c4aa6ba9a064e9e4cd012dc59ee92b8d2809a0d7351cb19acc290",
+            "contract": "ga-bundle-consumption-receipt-v1",
+            "eligible_for_current": false,
+            "function_calls": 62683,
+            "institutional_authorization": "NOT_ESTABLISHED",
+            "loaded_model_fingerprint": "9eb18128010b1ba3d99dff6c7535fbb1f3cb90d0dd1f90b6faac13ca75f7b030",
+            "loader_contract": "ga-captured-input-bundle-v1",
+            "optimizer_fingerprint": "1630c61463969e76e682bf657ac1fa8e68aa03189b125fe435c3c23eb7a1714d",
+            "optimizer_version": "ga-bundle-consumer-v1",
+            "parent_checkpoint_fingerprint": "4a5eb281fae3233fc24036836250890fb1d2c5c8c5d57f5206f8442d2a1326a5",
+            "publication": false,
+            "reasons": [],
+            "rng_entry_fingerprint": "0b08fbc1ebee82330489ac370488e7db50a85608a080d9786421679cbf793a8b",
+            "run_id": "5923ddf5-5ab6-453f-af70-d455f9a55d15",
+            "saved_best_promotion": false,
+            "scoring_context_fingerprint": "e82ee6a1f123dfac071d5eda719a06e1ccb53aa02d299fe7269023c5b10a0a16",
+            "state": "PAUSED",
+            "verification_scope": "TECHNICAL_CONSUMPTION_OF_CAPTURED_BUNDLE_ONLY",
+            "verification_status": "VERIFIED"
+          },
+          "schedule_promoted": false
+        },
+        "shortages": [],
+        "latest_candidate_fingerprint": "bd0d25ad59ebb991b98e2c84297390a9dfdaf362629b3d188f0c3bf21768ef02",
+        "reviews": [],
+        "commands": [
+          {
+            "action": "NATIVE_ADAPTER_OWNERSHIP",
+            "actor": "00000000-0000-4000-8000-000000007501",
+            "adapter_release": "b7ac150601c1214f159a4f829db2c1c5bd8b8bd95cb7ece4202fd4d25a3d80a8",
+            "at": "2026-11-23T04:07:38.098309+00:00",
+            "ownership": "25192a82bbe8ba2d99ac45ae0369c41d0c2fe54f9cfe034190f3c7025f071c8e",
+            "parent": null,
+            "run_id": "4e1eb3f0-9b49-43ae-bf36-4fc347329923",
+            "sequence": 1,
+            "fingerprint": "4d091602f4d4ad1fa86c7edb0487cf811359f7ecd4da83c125fd698e97fc88d5"
+          }
+        ],
+        "native_verified": false,
+        "browser_verified": false,
+        "generated": true,
+        "execution_classification": "OFFLINE_IN_PROCESS_TRANSPORT_NOT_NATIVE",
+        "segment_history": [
+          {
+            "adapter_release": "b7ac150601c1214f159a4f829db2c1c5bd8b8bd95cb7ece4202fd4d25a3d80a8",
+            "elapsed_seconds": 2.286417299997993,
+            "fence": 1,
+            "generation": 0,
+            "inner_fingerprint": "4a5eb281fae3233fc24036836250890fb1d2c5c8c5d57f5206f8442d2a1326a5",
+            "inner_parent": null,
+            "inner_sequence": 1,
+            "original_rng_fingerprint": "0b08fbc1ebee82330489ac370488e7db50a85608a080d9786421679cbf793a8b",
+            "parent": null,
+            "result_fingerprint": "73d728b71c8fd79827cc6e5137895d4dba763ec26e537aa4ade52bf333277e12",
+            "run_id": "4e1eb3f0-9b49-43ae-bf36-4fc347329923",
+            "sequence": 1
+          },
+          {
+            "adapter_release": "b7ac150601c1214f159a4f829db2c1c5bd8b8bd95cb7ece4202fd4d25a3d80a8",
+            "elapsed_seconds": 2.699272400001064,
+            "fence": 2,
+            "generation": 1,
+            "inner_fingerprint": "a644b57ac86a1524777b40ac229f7583c43374bb3d4668f21acea1d9cf89d9db",
+            "inner_parent": "4a5eb281fae3233fc24036836250890fb1d2c5c8c5d57f5206f8442d2a1326a5",
+            "inner_sequence": 2,
+            "original_rng_fingerprint": "82c09ca0385299113d6e440def72db7f1530024b2cedc52cfcaaa49153cd0f40",
+            "parent": "25ff7c5360b282fdd3b51fe7c11bbe3b3ca495d1faba29458cba6a57c6e96ea3",
+            "result_fingerprint": "bd0d25ad59ebb991b98e2c84297390a9dfdaf362629b3d188f0c3bf21768ef02",
+            "run_id": "4e1eb3f0-9b49-43ae-bf36-4fc347329923",
+            "sequence": 2
+          }
+        ],
+        "physical_worker_termination": "NOT_VERIFIED",
+        "checkpoint_witness": "CALLER_SUPPLIED_PROVIDER_NOT_DEPLOYMENT_QUALIFIED",
+        "legacy_cycle_native_projection": false
+      },
+      "supervision": {
+        "contract": "fictional-finite-supervisor-v1",
+        "run_id": "4e1eb3f0-9b49-43ae-bf36-4fc347329923",
+        "cycle_state": "COMPLETED",
+        "controller_state": "ACKNOWLEDGED",
+        "pending_reconciliation": false,
+        "failure_audit_error": null,
+        "history": [
+          {
+            "actor": "00000000-0000-4000-8000-000000007501",
+            "adapter_release": "b7ac150601c1214f159a4f829db2c1c5bd8b8bd95cb7ece4202fd4d25a3d80a8",
+            "at": 1795406858.1046338,
+            "before_sequence": 0,
+            "before_tip": null,
+            "binding": "8887407ffdc96a070daeff254678379fcfb4f8415c7b6650d18bc869ca393046",
+            "event": "SEGMENT_INTENT",
+            "fence": 1,
+            "lease_until": 1795406918.1046178,
+            "nonce": "88bc92e2-868b-4872-936e-e06d0b2d7e8e",
+            "owner": "6150bbd7-2f34-444c-b638-a57ac7e69e64",
+            "parent": null,
+            "run_id": "4e1eb3f0-9b49-43ae-bf36-4fc347329923",
+            "sequence": 1
+          },
+          {
+            "at": 1795406858.2738779,
+            "binding": "8887407ffdc96a070daeff254678379fcfb4f8415c7b6650d18bc869ca393046",
+            "created_100ns": null,
+            "event": "TRANSPORT_STARTED",
+            "fence": 1,
+            "mode": "OFFLINE_IN_PROCESS_TRANSPORT_NOT_NATIVE",
+            "nonce": "88bc92e2-868b-4872-936e-e06d0b2d7e8e",
+            "owner": "6150bbd7-2f34-444c-b638-a57ac7e69e64",
+            "parent": "8408d46af932c7e103359256cd6eaea3b8a0d4e5bfcd66e9170135a9e9a778b0",
+            "pid": null,
+            "preservation": null,
+            "run_id": "4e1eb3f0-9b49-43ae-bf36-4fc347329923",
+            "sequence": 2
+          },
+          {
+            "at": 1795406859.478755,
+            "binding": "8887407ffdc96a070daeff254678379fcfb4f8415c7b6650d18bc869ca393046",
+            "event": "TRANSPORT_EXIT",
+            "native_verified": false,
+            "nonce": "88bc92e2-868b-4872-936e-e06d0b2d7e8e",
+            "observation_fingerprint": "80f04d39c24c65b8788cf13aa0b14162e7087119c6556103ed550a5c170523ea",
+            "parent": "ace60896151dd50812aa2c0eab7be01e558e1af593f8badef1d11112e21af104",
+            "run_id": "4e1eb3f0-9b49-43ae-bf36-4fc347329923",
+            "sequence": 3
+          },
+          {
+            "actor": "00000000-0000-4000-8000-000000007501",
+            "at": 1795406861.02779,
+            "binding": "8887407ffdc96a070daeff254678379fcfb4f8415c7b6650d18bc869ca393046",
+            "checkpoint": {
+              "RNG_fingerprint": "0b08fbc1ebee82330489ac370488e7db50a85608a080d9786421679cbf793a8b",
+              "best_ever_present": true,
+              "best_fitness": 450.0,
+              "bundle_fingerprint": "f000e6319c9d03decb90786d801dff7fe216ea0d40b3a2e4d1de53978f965ffb",
+              "captured_policies_fingerprint": "86b8b6dc9231bb6f2337ddd2a680785123cdbb581194f22b903948d3dd4e2930",
+              "checkpoint_fingerprint": "4a5eb281fae3233fc24036836250890fb1d2c5c8c5d57f5206f8442d2a1326a5",
+              "configuration_fingerprint": "a5c59432350ab4fdb921568ce99d673e433503f86d6ac70ad4b42e15607090d9",
+              "generation": 0,
+              "history_fingerprint": "9b752003a47181d209ce3e9a17b5ee9119367b1bef560527f918dd22b459f392",
+              "history_points": 1,
+              "native_verified": false,
+              "next_generation": 1,
+              "optimizer_fingerprint": "1630c61463969e76e682bf657ac1fa8e68aa03189b125fe435c3c23eb7a1714d",
+              "original_codec_verified": true,
+              "population": 2,
+              "present": true,
+              "scoring_fingerprint": "e82ee6a1f123dfac071d5eda719a06e1ccb53aa02d299fe7269023c5b10a0a16",
+              "sequence": 1
+            },
+            "event": "VERIFIED_SEGMENT",
+            "fence": 1,
+            "native_transport": false,
+            "nonce": "88bc92e2-868b-4872-936e-e06d0b2d7e8e",
+            "parent": "f993e61c2daed96642acdc3df25c7237ff0f22907759f4e90e82065356ef56af",
+            "recovery_kind": "COMMITTED_NEW_BOUNDARY",
+            "run_id": "4e1eb3f0-9b49-43ae-bf36-4fc347329923",
+            "sequence": 4,
+            "sequence_observed": 1,
+            "tip_observed": "25ff7c5360b282fdd3b51fe7c11bbe3b3ca495d1faba29458cba6a57c6e96ea3"
+          },
+          {
+            "actor": "00000000-0000-4000-8000-000000007501",
+            "adapter_release": "b7ac150601c1214f159a4f829db2c1c5bd8b8bd95cb7ece4202fd4d25a3d80a8",
+            "at": 1795406862.1101272,
+            "before_sequence": 1,
+            "before_tip": "25ff7c5360b282fdd3b51fe7c11bbe3b3ca495d1faba29458cba6a57c6e96ea3",
+            "binding": "8887407ffdc96a070daeff254678379fcfb4f8415c7b6650d18bc869ca393046",
+            "event": "SEGMENT_INTENT",
+            "fence": 2,
+            "lease_until": 1795406922.1100101,
+            "nonce": "e2f46e30-b6df-4c5a-a829-acabe55ee573",
+            "owner": "9930c56a-175d-4aa0-ba7f-9bf59a53cd68",
+            "parent": "74eddc7b5304d69d80a32da69ab0dbd4bf0e5103e8aa2afbdf6556477a568393",
+            "run_id": "4e1eb3f0-9b49-43ae-bf36-4fc347329923",
+            "sequence": 5
+          },
+          {
+            "at": 1795406862.2084303,
+            "binding": "8887407ffdc96a070daeff254678379fcfb4f8415c7b6650d18bc869ca393046",
+            "created_100ns": null,
+            "event": "TRANSPORT_STARTED",
+            "fence": 2,
+            "mode": "OFFLINE_IN_PROCESS_TRANSPORT_NOT_NATIVE",
+            "nonce": "e2f46e30-b6df-4c5a-a829-acabe55ee573",
+            "owner": "9930c56a-175d-4aa0-ba7f-9bf59a53cd68",
+            "parent": "6b63ff62f39cb067a06df303f22dd42e2abe808449890a24d726013914956578",
+            "pid": null,
+            "preservation": null,
+            "run_id": "4e1eb3f0-9b49-43ae-bf36-4fc347329923",
+            "sequence": 6
+          },
+          {
+            "at": 1795406863.815883,
+            "binding": "8887407ffdc96a070daeff254678379fcfb4f8415c7b6650d18bc869ca393046",
+            "event": "TRANSPORT_EXIT",
+            "native_verified": false,
+            "nonce": "e2f46e30-b6df-4c5a-a829-acabe55ee573",
+            "observation_fingerprint": "80f04d39c24c65b8788cf13aa0b14162e7087119c6556103ed550a5c170523ea",
+            "parent": "d8106f6c4632bc6af76526a480a11f05a5beed78961a8a741703430a1237e110",
+            "run_id": "4e1eb3f0-9b49-43ae-bf36-4fc347329923",
+            "sequence": 7
+          },
+          {
+            "actor": "00000000-0000-4000-8000-000000007501",
+            "at": 1795406865.371805,
+            "binding": "8887407ffdc96a070daeff254678379fcfb4f8415c7b6650d18bc869ca393046",
+            "checkpoint": {
+              "RNG_fingerprint": "82c09ca0385299113d6e440def72db7f1530024b2cedc52cfcaaa49153cd0f40",
+              "best_ever_present": true,
+              "best_fitness": 450.0,
+              "bundle_fingerprint": "f000e6319c9d03decb90786d801dff7fe216ea0d40b3a2e4d1de53978f965ffb",
+              "captured_policies_fingerprint": "86b8b6dc9231bb6f2337ddd2a680785123cdbb581194f22b903948d3dd4e2930",
+              "checkpoint_fingerprint": "a644b57ac86a1524777b40ac229f7583c43374bb3d4668f21acea1d9cf89d9db",
+              "configuration_fingerprint": "a5c59432350ab4fdb921568ce99d673e433503f86d6ac70ad4b42e15607090d9",
+              "generation": 1,
+              "history_fingerprint": "f0f651044f4835b2e6f5d7e043cab1014848b016c8d920889c826a75ab1bb36d",
+              "history_points": 2,
+              "native_verified": false,
+              "next_generation": 2,
+              "optimizer_fingerprint": "1630c61463969e76e682bf657ac1fa8e68aa03189b125fe435c3c23eb7a1714d",
+              "original_codec_verified": true,
+              "population": 2,
+              "present": true,
+              "scoring_fingerprint": "e82ee6a1f123dfac071d5eda719a06e1ccb53aa02d299fe7269023c5b10a0a16",
+              "sequence": 2
+            },
+            "event": "VERIFIED_SEGMENT",
+            "fence": 2,
+            "native_transport": false,
+            "nonce": "e2f46e30-b6df-4c5a-a829-acabe55ee573",
+            "parent": "bea526242b1fe7269ce7471c4dc0f7c1ec97d2331157212ab61e68dae3154695",
+            "recovery_kind": "COMMITTED_NEW_BOUNDARY",
+            "run_id": "4e1eb3f0-9b49-43ae-bf36-4fc347329923",
+            "sequence": 8,
+            "sequence_observed": 2,
+            "tip_observed": "3c43541c99aa97eb57c4b091dacec7009ed89c66f87d0d06064d5f76fb9bfa01"
+          }
+        ],
+        "checkpoint": {
+          "present": true,
+          "sequence": 2,
+          "generation": 1,
+          "next_generation": 2,
+          "population": 2,
+          "best_ever_present": true,
+          "best_fitness": 450.0,
+          "history_points": 2,
+          "history_fingerprint": "f0f651044f4835b2e6f5d7e043cab1014848b016c8d920889c826a75ab1bb36d",
+          "RNG_fingerprint": "82c09ca0385299113d6e440def72db7f1530024b2cedc52cfcaaa49153cd0f40",
+          "checkpoint_fingerprint": "a644b57ac86a1524777b40ac229f7583c43374bb3d4668f21acea1d9cf89d9db",
+          "bundle_fingerprint": "f000e6319c9d03decb90786d801dff7fe216ea0d40b3a2e4d1de53978f965ffb",
+          "configuration_fingerprint": "a5c59432350ab4fdb921568ce99d673e433503f86d6ac70ad4b42e15607090d9",
+          "optimizer_fingerprint": "1630c61463969e76e682bf657ac1fa8e68aa03189b125fe435c3c23eb7a1714d",
+          "scoring_fingerprint": "e82ee6a1f123dfac071d5eda719a06e1ccb53aa02d299fe7269023c5b10a0a16",
+          "captured_policies_fingerprint": "86b8b6dc9231bb6f2337ddd2a680785123cdbb581194f22b903948d3dd4e2930",
+          "original_codec_verified": true,
+          "native_verified": false
+        },
+        "native_execution": "NOT_IMPLEMENTED_NOT_QUALIFIED",
+        "physical_termination": "NOT_VERIFIED",
+        "seven_day": "NO_GO",
+        "institutional_continuous_optimization": "DISABLED"
+      },
+      "transport": "OFFLINE_IN_PROCESS_TRANSPORT_NOT_NATIVE",
+      "physical_exit_verified": false,
+      "native_result_verified": false,
+      "attempt_count": 2,
+      "observations": [
+        {
+          "active_processes": null,
+          "created_100ns": null,
+          "exit_code": null,
+          "exit_verified": false,
+          "kind": "OFFLINE_IN_PROCESS_TRANSPORT_NOT_NATIVE",
+          "no_process_created": true,
+          "pid": null
+        },
+        {
+          "active_processes": null,
+          "created_100ns": null,
+          "exit_code": null,
+          "exit_verified": false,
+          "kind": "OFFLINE_IN_PROCESS_TRANSPORT_NOT_NATIVE",
+          "no_process_created": true,
+          "pid": null
+        }
+      ],
+      "failure_audit_error": null,
+      "recovery_death_observations": [],
+      "production_admission": "BLOCKED",
+      "institutional_promotion": false,
+      "seven_day": "NO_GO"
+    }
+  ],
+  "timetable": {
+    "contract": "fictional-scheduling-continuation-v1",
+    "prototype_only": true,
+    "production_admission": "BLOCKED",
+    "institutional_promotion": false,
+    "continuous_optimization": "DISABLED",
+    "active_institutional_restore": false,
+    "seven_day": "NO_GO",
+    "state": "APPROVED_PROTOTYPE_VERSION",
+    "version": 1,
+    "version_fingerprint": "510fc43154b12621f20250331167d391257029a98c8f14c15b46d60ae5a300c1",
+    "workload": {
+      "assigned_units": 3,
+      "faculty_code": 2,
+      "maximum_teaching_units": 40,
+      "minimum_deficit": 0,
+      "minimum_teaching_units": 3,
+      "soft_target_teaching_units": 24
+    },
+    "provenance": {
+      "base_bundle": "c02e12d966cb9fd06a51cebefc502e7fd59815dcdbe001657e43ae6c9b56121e",
+      "contract": "fictional-input-preparation-v1",
+      "minimum_policy": {
+        "actor": "00000000-0000-4000-8000-000000007501",
+        "at": "2026-11-23T04:07:37.162573+00:00",
+        "digest": "4a2a4b7f0778756a9acafe51ea79a277a46d2de5b9351facb2acb9e64b5e0d29",
+        "minimums": [
+          {
+            "faculty_code": 2,
+            "minimum_teaching_units": 3
+          }
+        ],
+        "revision": 1
+      },
+      "original_source_dataset": "475552520369a5853fc56e15c43446f81d958d3f2eea554b32f725b24d948a05",
+      "preference_revisions": {
+        "1": {
+          "digest": "fa1290d0933917d0bd97295ed48d4fc4af0da423639b090ef119c180bad8dbf2",
+          "revision": 0
+        },
+        "2": {
+          "digest": "20815eab37b0c364db32815d717a1ea009b611cb8d538265c2405a7c0c0ab7d3",
+          "revision": 1
+        }
+      },
+      "preferences_digest": "8c3123d278191e947b96440eeb647ee85abfbbb6572441ef57765229c781b9ee",
+      "scope": {
+        "academic_year": "FICTIONAL-YEAR",
+        "catalog_revision": "FICTIONAL-CATALOG-1",
+        "department_id": "00000000-0000-4000-8000-000000007510",
+        "term": "FICTIONAL-TERM"
+      },
+      "weights_policy": {
+        "actor": "00000000-0000-4000-8000-000000007561",
+        "approval": "FICTIONAL_DEPARTMENT_CHAIR_APPROVED_COEFFICIENTS_NOT_INSTITUTIONAL",
+        "at": "2026-11-23T04:07:36.905067+00:00",
+        "body": {
+          "absolute_max_teaching_load": 40,
+          "daily_load_penalty": 10,
+          "daily_load_step_minutes": 60,
+          "day_penalty": 17,
+          "gap_penalty": 10,
+          "heavy_overload_penalty": 25,
+          "lecture_lab_penalty": 5,
+          "load_balance_penalty": 10,
+          "load_tolerance": 3,
+          "max_daily_teaching_minutes": 360,
+          "max_preparations": 3,
+          "overload_penalty": 10,
+          "overload_warning_threshold": 30,
+          "preparation_penalty": 10,
+          "regular_teaching_load": 24,
+          "subject_penalty": 70,
+          "target_teaching_load": 12,
+          "time_penalty": 10,
+          "total_workload_target": 24,
+          "underload_penalty": 25,
+          "workload_step_units": 3
+        },
+        "digest": "568ed002b635fe4c5835deb46c4b76e815857ef26567e53496ea13b8ed52888a",
+        "revision": 1
+      }
+    },
+    "schedule": [
+      {
+        "day": "T",
+        "end": "10:30",
+        "faculty": "2",
+        "room": "Fictional prototype room",
+        "section": "SYN-P-1",
+        "start": "07:30",
+        "subject": "SYN-WB",
+        "title": "Fictional prototype",
+        "type": "Lecture"
+      }
+    ],
+    "current_institutional_or_latest_policy_revalidation": "NOT_ESTABLISHED"
+  }
+}

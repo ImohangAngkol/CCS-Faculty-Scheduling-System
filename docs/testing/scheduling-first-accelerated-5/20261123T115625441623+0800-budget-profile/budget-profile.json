@@ -1,0 +1,503 @@
+{
+  "schema": "a5-bounded-nonnative-budget-probe-v1",
+  "mode": "profile",
+  "outcome": "CENSORED_AT_DIAGNOSTIC_WINDOW_NOT_A_GA_PASS",
+  "error_type": null,
+  "initial_population_seconds": 1.1830914999882225,
+  "generation1_wall_seconds": 20.02362439999706,
+  "generation1_CPU_seconds": 19.484375,
+  "CPU_to_wall_ratio": 0.9730693410331278,
+  "diagnostic_window_seconds": 20,
+  "original_worker_segment_guard_unchanged_seconds": 60,
+  "worker_maximum_guard_unchanged_seconds": 600,
+  "profiling_overhead_present": true,
+  "SQL_connections_during_timed_phase": 0,
+  "offered_units": 6,
+  "configured_minimum_total": 12,
+  "aggregate_minimum_shortage": 6,
+  "initial_original_fitness": 450,
+  "initial_history": [
+    {
+      "generation": 0,
+      "best_fitness": 450
+    }
+  ],
+  "exhaustive_diagnostic": [
+    {
+      "assignment": [
+        1,
+        1
+      ],
+      "teaching_units": {
+        "1": 6,
+        "2": 0
+      },
+      "fitness": 450,
+      "breakdown": {
+        "subject_preference": 0,
+        "time_preference": 0,
+        "day_preference": 0,
+        "schedule_style": 0,
+        "lecture_lab_preference": 0,
+        "number_of_preparations": 0,
+        "teaching_load_balance": 450,
+        "daily_teaching_load": 0
+      },
+      "classification": "EXHAUSTIVE_FICTIONAL_ASSIGNMENT_DIAGNOSTIC_NOT_GA_OUTPUT"
+    },
+    {
+      "assignment": [
+        1,
+        2
+      ],
+      "teaching_units": {
+        "1": 3,
+        "2": 3
+      },
+      "fitness": 450,
+      "breakdown": {
+        "subject_preference": 0,
+        "time_preference": 0,
+        "day_preference": 0,
+        "schedule_style": 0,
+        "lecture_lab_preference": 0,
+        "number_of_preparations": 0,
+        "teaching_load_balance": 450,
+        "daily_teaching_load": 0
+      },
+      "classification": "EXHAUSTIVE_FICTIONAL_ASSIGNMENT_DIAGNOSTIC_NOT_GA_OUTPUT"
+    },
+    {
+      "assignment": [
+        2,
+        1
+      ],
+      "teaching_units": {
+        "1": 3,
+        "2": 3
+      },
+      "fitness": 450,
+      "breakdown": {
+        "subject_preference": 0,
+        "time_preference": 0,
+        "day_preference": 0,
+        "schedule_style": 0,
+        "lecture_lab_preference": 0,
+        "number_of_preparations": 0,
+        "teaching_load_balance": 450,
+        "daily_teaching_load": 0
+      },
+      "classification": "EXHAUSTIVE_FICTIONAL_ASSIGNMENT_DIAGNOSTIC_NOT_GA_OUTPUT"
+    },
+    {
+      "assignment": [
+        2,
+        2
+      ],
+      "teaching_units": {
+        "1": 0,
+        "2": 6
+      },
+      "fitness": 450,
+      "breakdown": {
+        "subject_preference": 0,
+        "time_preference": 0,
+        "day_preference": 0,
+        "schedule_style": 0,
+        "lecture_lab_preference": 0,
+        "number_of_preparations": 0,
+        "teaching_load_balance": 450,
+        "daily_teaching_load": 0
+      },
+      "classification": "EXHAUSTIVE_FICTIONAL_ASSIGNMENT_DIAGNOSTIC_NOT_GA_OUTPUT"
+    }
+  ],
+  "top_exclusive": [
+    {
+      "function": "copy.py:110:deepcopy",
+      "primitive_calls": 1503,
+      "total_calls": 14468739,
+      "exclusive_seconds": 5.999929000000001,
+      "cumulative_seconds": 36.0085466
+    },
+    {
+      "function": "copy.py:198:_deepcopy_dict",
+      "primitive_calls": 1385,
+      "total_calls": 595580,
+      "exclusive_seconds": 3.9082509,
+      "cumulative_seconds": 18.4486326
+    },
+    {
+      "function": "copy.py:228:_reconstruct",
+      "primitive_calls": 713,
+      "total_calls": 594927,
+      "exclusive_seconds": 2.1716062000000003,
+      "cumulative_seconds": 35.9071957
+    },
+    {
+      "function": "copy.py:212:_keep_alive",
+      "primitive_calls": 1245057,
+      "total_calls": 1245057,
+      "exclusive_seconds": 0.7281841,
+      "cumulative_seconds": 1.1649964000000002
+    },
+    {
+      "function": "backend/~:0:<method 'get' of 'dict' objects>",
+      "primitive_calls": 3330360,
+      "total_calls": 3330360,
+      "exclusive_seconds": 0.6341003000000001,
+      "cumulative_seconds": 0.6341003000000001
+    },
+    {
+      "function": "backend/~:0:<built-in method builtins.id>",
+      "primitive_calls": 3839294,
+      "total_calls": 3839294,
+      "exclusive_seconds": 0.5701018,
+      "cumulative_seconds": 0.5701018
+    },
+    {
+      "function": "backend/~:0:<method 'update' of 'dict' objects>",
+      "primitive_calls": 604228,
+      "total_calls": 604228,
+      "exclusive_seconds": 0.46171680000000004,
+      "cumulative_seconds": 0.46302750000000004
+    },
+    {
+      "function": "copy.py:172:_deepcopy_list",
+      "primitive_calls": 1033,
+      "total_calls": 38553,
+      "exclusive_seconds": 0.37721340000000003,
+      "cumulative_seconds": 35.9160987
+    },
+    {
+      "function": "backend/~:0:<method 'append' of 'list' objects>",
+      "primitive_calls": 1938797,
+      "total_calls": 1938797,
+      "exclusive_seconds": 0.35313520000000004,
+      "cumulative_seconds": 0.35313520000000004
+    },
+    {
+      "function": "backend/~:0:<method '__reduce_ex__' of 'object' objects>",
+      "primitive_calls": 594927,
+      "total_calls": 594927,
+      "exclusive_seconds": 0.3409356,
+      "cumulative_seconds": 0.34936470000000003
+    },
+    {
+      "function": "copy.py:233:<genexpr>",
+      "primitive_calls": 1189854,
+      "total_calls": 1189854,
+      "exclusive_seconds": 0.33044660000000003,
+      "cumulative_seconds": 0.47649300000000006
+    },
+    {
+      "function": "backend/~:0:<built-in method builtins.getattr>",
+      "primitive_calls": 1341690,
+      "total_calls": 1341690,
+      "exclusive_seconds": 0.32032550000000004,
+      "cumulative_seconds": 0.32032550000000004
+    },
+    {
+      "function": "backend/~:0:<built-in method builtins.isinstance>",
+      "primitive_calls": 1643291,
+      "total_calls": 1644629,
+      "exclusive_seconds": 0.2889683,
+      "cumulative_seconds": 0.3216375
+    },
+    {
+      "function": "copyreg.py:103:__newobj__",
+      "primitive_calls": 593573,
+      "total_calls": 593573,
+      "exclusive_seconds": 0.2569792,
+      "cumulative_seconds": 0.41447520000000004
+    },
+    {
+      "function": "backend/~:0:<built-in method __new__ of type object at 0x00007FFE64236D90>",
+      "primitive_calls": 659758,
+      "total_calls": 659758,
+      "exclusive_seconds": 0.17550210000000002,
+      "cumulative_seconds": 0.17550210000000002
+    },
+    {
+      "function": "backend/services/ga_checkpoint_service.py:112:encode",
+      "primitive_calls": 16,
+      "total_calls": 102526,
+      "exclusive_seconds": 0.14292000000000002,
+      "cumulative_seconds": 0.15697850000000002
+    },
+    {
+      "function": "backend/~:0:<method 'items' of 'dict' objects>",
+      "primitive_calls": 621409,
+      "total_calls": 621409,
+      "exclusive_seconds": 0.1403108,
+      "cumulative_seconds": 0.1403108
+    },
+    {
+      "function": "backend/~:0:<built-in method builtins.hasattr>",
+      "primitive_calls": 602836,
+      "total_calls": 602836,
+      "exclusive_seconds": 0.11994800000000001,
+      "cumulative_seconds": 0.11994800000000001
+    },
+    {
+      "function": "backend/genetic_algorithm/operators/Swap.py:202:create_child_by_faculty_swap",
+      "primitive_calls": 7,
+      "total_calls": 7,
+      "exclusive_seconds": 0.11908450000000001,
+      "cumulative_seconds": 35.903305700000004
+    },
+    {
+      "function": "backend/services/ga_bundle_runtime.py:236:observed",
+      "primitive_calls": 1,
+      "total_calls": 99190,
+      "exclusive_seconds": 0.1024685,
+      "cumulative_seconds": 0.20341050000000002
+    },
+    {
+      "function": "backend/~:0:<built-in method builtins.issubclass>",
+      "primitive_calls": 617188,
+      "total_calls": 617188,
+      "exclusive_seconds": 0.09920280000000001,
+      "cumulative_seconds": 0.0992157
+    },
+    {
+      "function": "backend/services/ga_checkpoint_service.py:144:decode_graph",
+      "primitive_calls": 4,
+      "total_calls": 4,
+      "exclusive_seconds": 0.0925055,
+      "cumulative_seconds": 0.1733733
+    },
+    {
+      "function": "decoder.py:351:raw_decode",
+      "primitive_calls": 9,
+      "total_calls": 9,
+      "exclusive_seconds": 0.0896975,
+      "cumulative_seconds": 0.0945846
+    },
+    {
+      "function": "backend/genetic_algorithm/operators/FitnessFunction.py:983:faculty_preference_fitness",
+      "primitive_calls": 669,
+      "total_calls": 669,
+      "exclusive_seconds": 0.0783571,
+      "cumulative_seconds": 1.5195616
+    },
+    {
+      "function": "dis.py:754:_get_instructions_bytes",
+      "primitive_calls": 17519,
+      "total_calls": 17519,
+      "exclusive_seconds": 0.06603010000000001,
+      "cumulative_seconds": 0.175816
+    }
+  ],
+  "top_cumulative": [
+    {
+      "function": "copy.py:110:deepcopy",
+      "primitive_calls": 1503,
+      "total_calls": 14468739,
+      "exclusive_seconds": 5.999929000000001,
+      "cumulative_seconds": 36.0085466
+    },
+    {
+      "function": "copy.py:172:_deepcopy_list",
+      "primitive_calls": 1033,
+      "total_calls": 38553,
+      "exclusive_seconds": 0.37721340000000003,
+      "cumulative_seconds": 35.9160987
+    },
+    {
+      "function": "copy.py:228:_reconstruct",
+      "primitive_calls": 713,
+      "total_calls": 594927,
+      "exclusive_seconds": 2.1716062000000003,
+      "cumulative_seconds": 35.9071957
+    },
+    {
+      "function": "backend/genetic_algorithm/operators/Swap.py:202:create_child_by_faculty_swap",
+      "primitive_calls": 7,
+      "total_calls": 7,
+      "exclusive_seconds": 0.11908450000000001,
+      "cumulative_seconds": 35.903305700000004
+    },
+    {
+      "function": "copy.py:198:_deepcopy_dict",
+      "primitive_calls": 1385,
+      "total_calls": 595580,
+      "exclusive_seconds": 3.9082509,
+      "cumulative_seconds": 18.4486326
+    },
+    {
+      "function": "copy.py:181:_deepcopy_tuple",
+      "primitive_calls": 16123,
+      "total_calls": 16123,
+      "exclusive_seconds": 0.0454436,
+      "cumulative_seconds": 13.466685900000002
+    },
+    {
+      "function": "backend/genetic_algorithm/utils/FitnessObservation.py:10:wrapped",
+      "primitive_calls": 669,
+      "total_calls": 669,
+      "exclusive_seconds": 0.0032574,
+      "cumulative_seconds": 1.527679
+    },
+    {
+      "function": "backend/genetic_algorithm/operators/FitnessFunction.py:983:faculty_preference_fitness",
+      "primitive_calls": 669,
+      "total_calls": 669,
+      "exclusive_seconds": 0.0783571,
+      "cumulative_seconds": 1.5195616
+    },
+    {
+      "function": "backend/genetic_algorithm/operators/FitnessFunction.py:444:_build_effective_preferences",
+      "primitive_calls": 669,
+      "total_calls": 669,
+      "exclusive_seconds": 0.0017396,
+      "cumulative_seconds": 1.270721
+    },
+    {
+      "function": "backend/genetic_algorithm/operators/FitnessFunction.py:147:_legacy_preferences_to_map",
+      "primitive_calls": 669,
+      "total_calls": 669,
+      "exclusive_seconds": 0.0372002,
+      "cumulative_seconds": 1.2511938
+    },
+    {
+      "function": "copy.py:212:_keep_alive",
+      "primitive_calls": 1245057,
+      "total_calls": 1245057,
+      "exclusive_seconds": 0.7281841,
+      "cumulative_seconds": 1.1649964000000002
+    },
+    {
+      "function": "backend/services/ga_bundle_optimizer.py:102:restore",
+      "primitive_calls": 1,
+      "total_calls": 1,
+      "exclusive_seconds": 9.32e-05,
+      "cumulative_seconds": 0.9191527
+    },
+    {
+      "function": "backend/~:0:<method 'get' of 'dict' objects>",
+      "primitive_calls": 3330360,
+      "total_calls": 3330360,
+      "exclusive_seconds": 0.6341003000000001,
+      "cumulative_seconds": 0.6341003000000001
+    },
+    {
+      "function": "backend/services/ga_checkpoint_service.py:223:validate_state",
+      "primitive_calls": 2,
+      "total_calls": 2,
+      "exclusive_seconds": 0.0001342,
+      "cumulative_seconds": 0.6083972000000001
+    },
+    {
+      "function": "backend/services/ga_publication_service.py:8:validate_publication",
+      "primitive_calls": 12,
+      "total_calls": 12,
+      "exclusive_seconds": 0.0007622000000000001,
+      "cumulative_seconds": 0.6080969
+    },
+    {
+      "function": "backend/services/chromosome_service.py:639:payload_to_chromosome",
+      "primitive_calls": 12,
+      "total_calls": 12,
+      "exclusive_seconds": 0.004288800000000001,
+      "cumulative_seconds": 0.6011239
+    },
+    {
+      "function": "backend/~:0:<built-in method builtins.id>",
+      "primitive_calls": 3839294,
+      "total_calls": 3839294,
+      "exclusive_seconds": 0.5701018,
+      "cumulative_seconds": 0.5701018
+    },
+    {
+      "function": "backend/services/ga_bundle_optimizer.py:31:__init__",
+      "primitive_calls": 1,
+      "total_calls": 1,
+      "exclusive_seconds": 0.0001321,
+      "cumulative_seconds": 0.5284741000000001
+    },
+    {
+      "function": "copy.py:233:<genexpr>",
+      "primitive_calls": 1189854,
+      "total_calls": 1189854,
+      "exclusive_seconds": 0.33044660000000003,
+      "cumulative_seconds": 0.47649300000000006
+    },
+    {
+      "function": "backend/~:0:<method 'update' of 'dict' objects>",
+      "primitive_calls": 604228,
+      "total_calls": 604228,
+      "exclusive_seconds": 0.46171680000000004,
+      "cumulative_seconds": 0.46302750000000004
+    },
+    {
+      "function": "copyreg.py:103:__newobj__",
+      "primitive_calls": 593573,
+      "total_calls": 593573,
+      "exclusive_seconds": 0.2569792,
+      "cumulative_seconds": 0.41447520000000004
+    },
+    {
+      "function": "generic.py:6548:copy",
+      "primitive_calls": 3345,
+      "total_calls": 3345,
+      "exclusive_seconds": 0.0101949,
+      "cumulative_seconds": 0.36274730000000005
+    },
+    {
+      "function": "backend/~:0:<method 'append' of 'list' objects>",
+      "primitive_calls": 1938797,
+      "total_calls": 1938797,
+      "exclusive_seconds": 0.35313520000000004,
+      "cumulative_seconds": 0.35313520000000004
+    },
+    {
+      "function": "backend/~:0:<method '__reduce_ex__' of 'object' objects>",
+      "primitive_calls": 594927,
+      "total_calls": 594927,
+      "exclusive_seconds": 0.3409356,
+      "cumulative_seconds": 0.34936470000000003
+    },
+    {
+      "function": "backend/~:0:<built-in method builtins.isinstance>",
+      "primitive_calls": 1643291,
+      "total_calls": 1644629,
+      "exclusive_seconds": 0.2889683,
+      "cumulative_seconds": 0.3216375
+    }
+  ],
+  "crossover_functions": [
+    {
+      "function": "backend/genetic_algorithm/operators/Swap.py:202:create_child_by_faculty_swap",
+      "primitive_calls": 7,
+      "total_calls": 7,
+      "exclusive_seconds": 0.11908450000000001,
+      "cumulative_seconds": 35.903305700000004
+    }
+  ],
+  "deepcopy_functions": [
+    {
+      "function": "copy.py:110:deepcopy",
+      "primitive_calls": 1503,
+      "total_calls": 14468739,
+      "exclusive_seconds": 5.999929000000001,
+      "cumulative_seconds": 36.0085466
+    }
+  ],
+  "exclusive_groups_seconds": {
+    "deepcopy_file": 13.5610738,
+    "fitness_module": 0.1758468,
+    "crossover_module": 0.1311227,
+    "checkpoint_module": 0.0014102000000000001,
+    "publication_validation": 0.0008263000000000001
+  },
+  "classification": "ISOLATED_CPYTHON_IN_PROCESS_DIAGNOSTIC_NOT_NATIVE_ACCEPTANCE",
+  "native_workers": 0,
+  "Edge": 0,
+  "original_global_RNG_unchanged": true,
+  "raw_checkpoint_or_RNG_exported": false,
+  "source_locations": {
+    "outer_retry": "backend/services/ga_service.py:701",
+    "inner_retry": "backend/genetic_algorithm/operators/Swap.py:410"
+  }
+}

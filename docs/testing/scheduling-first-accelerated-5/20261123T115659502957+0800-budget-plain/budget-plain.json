@@ -1,0 +1,135 @@
+{
+  "schema": "a5-bounded-nonnative-budget-probe-v1",
+  "mode": "plain",
+  "outcome": "COMPLETED_WITHIN_DIAGNOSTIC_WINDOW",
+  "error_type": null,
+  "initial_population_seconds": 1.242235100013204,
+  "generation1_wall_seconds": 19.849533300002804,
+  "generation1_CPU_seconds": 19.34375,
+  "CPU_to_wall_ratio": 0.9745191339081644,
+  "diagnostic_window_seconds": 20,
+  "original_worker_segment_guard_unchanged_seconds": 60,
+  "worker_maximum_guard_unchanged_seconds": 600,
+  "profiling_overhead_present": false,
+  "SQL_connections_during_timed_phase": 0,
+  "offered_units": 6,
+  "configured_minimum_total": 12,
+  "aggregate_minimum_shortage": 6,
+  "initial_original_fitness": 450,
+  "initial_history": [
+    {
+      "generation": 0,
+      "best_fitness": 450
+    }
+  ],
+  "exhaustive_diagnostic": [
+    {
+      "assignment": [
+        1,
+        1
+      ],
+      "teaching_units": {
+        "1": 6,
+        "2": 0
+      },
+      "fitness": 450,
+      "breakdown": {
+        "subject_preference": 0,
+        "time_preference": 0,
+        "day_preference": 0,
+        "schedule_style": 0,
+        "lecture_lab_preference": 0,
+        "number_of_preparations": 0,
+        "teaching_load_balance": 450,
+        "daily_teaching_load": 0
+      },
+      "classification": "EXHAUSTIVE_FICTIONAL_ASSIGNMENT_DIAGNOSTIC_NOT_GA_OUTPUT"
+    },
+    {
+      "assignment": [
+        1,
+        2
+      ],
+      "teaching_units": {
+        "1": 3,
+        "2": 3
+      },
+      "fitness": 450,
+      "breakdown": {
+        "subject_preference": 0,
+        "time_preference": 0,
+        "day_preference": 0,
+        "schedule_style": 0,
+        "lecture_lab_preference": 0,
+        "number_of_preparations": 0,
+        "teaching_load_balance": 450,
+        "daily_teaching_load": 0
+      },
+      "classification": "EXHAUSTIVE_FICTIONAL_ASSIGNMENT_DIAGNOSTIC_NOT_GA_OUTPUT"
+    },
+    {
+      "assignment": [
+        2,
+        1
+      ],
+      "teaching_units": {
+        "1": 3,
+        "2": 3
+      },
+      "fitness": 450,
+      "breakdown": {
+        "subject_preference": 0,
+        "time_preference": 0,
+        "day_preference": 0,
+        "schedule_style": 0,
+        "lecture_lab_preference": 0,
+        "number_of_preparations": 0,
+        "teaching_load_balance": 450,
+        "daily_teaching_load": 0
+      },
+      "classification": "EXHAUSTIVE_FICTIONAL_ASSIGNMENT_DIAGNOSTIC_NOT_GA_OUTPUT"
+    },
+    {
+      "assignment": [
+        2,
+        2
+      ],
+      "teaching_units": {
+        "1": 0,
+        "2": 6
+      },
+      "fitness": 450,
+      "breakdown": {
+        "subject_preference": 0,
+        "time_preference": 0,
+        "day_preference": 0,
+        "schedule_style": 0,
+        "lecture_lab_preference": 0,
+        "number_of_preparations": 0,
+        "teaching_load_balance": 450,
+        "daily_teaching_load": 0
+      },
+      "classification": "EXHAUSTIVE_FICTIONAL_ASSIGNMENT_DIAGNOSTIC_NOT_GA_OUTPUT"
+    }
+  ],
+  "top_exclusive": [],
+  "top_cumulative": [],
+  "crossover_functions": [],
+  "deepcopy_functions": [],
+  "exclusive_groups_seconds": {
+    "deepcopy_file": 0,
+    "fitness_module": 0,
+    "crossover_module": 0,
+    "checkpoint_module": 0,
+    "publication_validation": 0
+  },
+  "classification": "ISOLATED_CPYTHON_IN_PROCESS_DIAGNOSTIC_NOT_NATIVE_ACCEPTANCE",
+  "native_workers": 0,
+  "Edge": 0,
+  "original_global_RNG_unchanged": true,
+  "raw_checkpoint_or_RNG_exported": false,
+  "source_locations": {
+    "outer_retry": "backend/services/ga_service.py:701",
+    "inner_retry": "backend/genetic_algorithm/operators/Swap.py:410"
+  }
+}

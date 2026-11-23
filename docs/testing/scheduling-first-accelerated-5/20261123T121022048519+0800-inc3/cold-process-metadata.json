@@ -1,0 +1,30 @@
+{
+  "nonce": "f26bbba7-e9f8-487d-bcd2-d4e39a700014",
+  "checkpoint": {
+    "present": true,
+    "sequence": 2,
+    "generation": 1,
+    "next_generation": 2,
+    "population": 2,
+    "best_ever_present": true,
+    "best_fitness": 450.0,
+    "history_points": 2,
+    "history_fingerprint": "f0f651044f4835b2e6f5d7e043cab1014848b016c8d920889c826a75ab1bb36d",
+    "RNG_fingerprint": "82c09ca0385299113d6e440def72db7f1530024b2cedc52cfcaaa49153cd0f40",
+    "checkpoint_fingerprint": "5088da26b5c1df18314d077f46a54a92580024039b3f56c7d5c643f52af3a346",
+    "bundle_fingerprint": "3e6b07015e8a3238bf9d98d4382cd8ffee887fa61407e4ff0f1f12fcac00a6d6",
+    "configuration_fingerprint": "a5c59432350ab4fdb921568ce99d673e433503f86d6ac70ad4b42e15607090d9",
+    "optimizer_fingerprint": "1630c61463969e76e682bf657ac1fa8e68aa03189b125fe435c3c23eb7a1714d",
+    "scoring_fingerprint": "bab036293d7465300bebcebdb7fb6916d3fe134288b380278333b6851bdbfe93",
+    "captured_policies_fingerprint": "e3aecb0ba3f0f4dab4dae6d359767da24b1852c14127d29dc17cb449efdaf786",
+    "original_codec_verified": true,
+    "native_verified": false
+  },
+  "classification": "FRESH_PROCESS_READ_ONLY_BOOTSTRAP_METADATA",
+  "native_workers": 0,
+  "GA_executions": 0,
+  "Session_run_calls": 0,
+  "browsers": 0,
+  "physical_resource_supervision": false,
+  "institutional_authority": false
+}

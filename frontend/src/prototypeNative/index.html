@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fictional scheduling workflow</title><link rel="stylesheet" href="/prototype/native/style.css">
+<script type="module" src="/prototype/native/console.mjs"></script></head><body><main>
+<h1>Fictional scheduling workflow</h1>
+<p>Isolated thesis prototype. Institutional admission and promotion are blocked. Continuous optimization is disabled. Seven-day experiment: NO-GO.</p>
+<p id="status" role="status" aria-live="polite">Sign in or restore your session. No worker starts automatically.</p>
+<form id="login"><label>Username <input id="username" autocomplete="username" required></label>
+<label>Password <input id="password" type="password" autocomplete="current-password" required></label><button>Sign in</button></form>
+<button id="session">Restore session and refresh authority</button>
+<button id="retry">Retry the same pending command</button><button id="reconcile">I inspected current state; clear pending command</button>
+<pre id="context" aria-label="Server scope and execution gate"></pre>
+<section id="preferences" hidden><h2>My faculty preferences</h2>
+<label>Authorized faculty <select id="faculty"></select></label><button id="load-preference">Load my preference revision</button>
+<p>Preference fields use the existing scoring contract. Faculty priority is server controlled. Exact meeting block editing is unavailable.</p>
+<label>Preference fields (JSON) <textarea id="preference" rows="14" spellcheck="false"></textarea></label>
+<button id="save-preference">Save my preference revision</button><button id="timetable">Read my approved prototype timetable</button></section>
+<section id="weights" hidden><h2>Chair coefficient review</h2><button id="load-weights">Load coefficients</button>
+<label>Original penalty coefficients (JSON) <textarea id="weight-values" rows="8" spellcheck="false"></textarea></label>
+<button id="approve-weights">Approve coefficient revision</button></section>
+<section id="minimums" hidden><h2>Individual teaching minimums</h2><button id="load-minimums">Load minimum revision</button>
+<p>A blank field means unspecified. A soft target is not a minimum. Eligibility totals are upper bounds, not proof of feasibility.</p>
+<div id="minimum-fields"></div><button id="save-minimums">Save explicit minimum revision</button></section>
+<section id="preparation" hidden><h2>Freeze scheduling inputs</h2><button id="selection">Read current revisions</button>
+<button id="freeze">Freeze the displayed revisions</button><label>Preparation identity <input id="prepared"></label>
+<button id="admit">Admit frozen request</button></section>
+<section id="runs" hidden><h2>Bounded run and candidate review</h2><button id="list">List authorized runs</button>
+<label>Run identity <input id="run"></label><button id="inspect">Refresh run</button>
+<p>Each segment requires an explicit request. Stop is cooperative; requesting Stop is not proof of worker exit.</p>
+<button id="segment">Execute one bounded segment</button><button id="stop">Request cooperative Stop</button>
+<button id="recover">Verify and reconcile this run</button>
+<p id="candidate" aria-live="polite"></p><pre id="schedule" aria-label="Actual assignments and workload qualification"></pre>
+<label>Comparison run <input id="other"></label><button id="compare">Compare compatible evaluations</button>
+<label>Review explanation <textarea id="explanation" rows="3"></textarea></label>
+<button id="approve">Approve prototype candidate</button><button id="reject">Reject candidate</button><button id="revise">Request revision</button>
+<p>Revision requests retain the reviewed candidate. Prepare a new input revision and run to respond.</p>
+<button id="versions">Read immutable approved versions</button>
+<button id="json">Export run JSON</button><button id="csv">Export run CSV</button><button id="txt">Export run text</button>
+</section><h2>Operation response</h2><pre id="result" aria-live="polite"></pre>
+</main></body></html>

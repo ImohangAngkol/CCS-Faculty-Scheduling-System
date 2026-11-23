@@ -1,0 +1,8 @@
+:root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+body { margin: 0; } main { max-width: 66rem; margin: auto; padding: 1.5rem; }
+section { border: 1px solid #888; padding: 1rem; margin-block: 1rem; }
+label { display: block; margin-block: .6rem; } input, select, textarea, button { font: inherit; }
+textarea { display: block; width: 95%; } button { margin: .3rem; padding: .5rem; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; max-height: 32rem; overflow: auto; }
+:focus-visible { outline: 3px solid #b68200; outline-offset: 2px; }
+[hidden] { display: none !important; }
